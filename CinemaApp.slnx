@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CinemaApp.BLL/CinemaApp.BLL.csproj" />
+  <Project Path="CinemaApp.DAL/CinemaApp.DAL.csproj" />
+  <Project Path="CinemaApp/CinemaApp.ConsoleUI.csproj" />
+</Solution>

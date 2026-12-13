@@ -1,0 +1,12 @@
+D:\Projects\CinemaApp\CinemaApp.DAL\bin\Debug\net10.0\CinemaApp.DAL.deps.json
+D:\Projects\CinemaApp\CinemaApp.DAL\bin\Debug\net10.0\CinemaApp.DAL.dll
+D:\Projects\CinemaApp\CinemaApp.DAL\bin\Debug\net10.0\CinemaApp.DAL.pdb
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.AssemblyInfoInputs.cache
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.AssemblyInfo.cs
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.csproj.CoreCompileInputs.cache
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.dll
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\refint\CinemaApp.DAL.dll
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.pdb
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\ref\CinemaApp.DAL.dll
+D:\Projects\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaAp.709B5FA0.Up2Date
