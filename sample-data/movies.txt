@@ -1,0 +1,4 @@
+1|Son qatar|Triller|118|16
+2|Dəniz feneri|Dram|105|12
+3|Kosmik səyahət|Fantastika|142|12
+4|Meşə dostları|Cizgi film|85|0
