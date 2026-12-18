@@ -9,11 +9,18 @@
 
   <ItemGroup>
     <PackageReference Include="Spectre.Console" Version="0.57.2" />
+    <PackageReference Include="Spectre.Console.ImageSharp" Version="0.57.2" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\CinemaApp.BLL\CinemaApp.BLL.csproj" />
     <ProjectReference Include="..\CinemaApp.DAL\CinemaApp.DAL.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="banner.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
   </ItemGroup>
 
 </Project>
