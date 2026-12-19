@@ -12,9 +12,10 @@ internal class Program
     private static readonly StorageType CurrentStorage = StorageType.File;
 
     // Red Velvet & Gold Tema Rəngləri (24-bit RGB)
-    private static readonly Color BgVelvet = new(62, 10, 20);        // #3E0A14 tünd məxməri qırmızı
-    private static readonly Color BorderGold = new(218, 165, 32);    // Qızılı çərçivə
-    private static readonly Color BorderCrimson = new(145, 25, 45);  // Tünd qırmızı çərçivə
+    private static readonly Color BgVelvet = new(5, 18, 10);
+    private static readonly Color BorderGold = new(0, 255, 100);
+    private static readonly Color BorderCrimson = new(0, 140, 60);
+
 
     private static string _lastStatusMessage = "Sistem hazırdır. Xoş izləmələr!";   
 
@@ -541,7 +542,7 @@ internal class Program
     private static string RunMoviesMenu(MovieService movieService, SessionService sessionService)
     {
         // Neon animasiya rəngləri (işıq dalğası effekti üçün)
-        string[] neonColors = { "aqua", "deepskyblue1", "magenta1", "hotpink", "yellow1", "springgreen1" };
+        string[] neonColors = { "red1", "orangered1", "darkorange", "orange1", "gold1", "yellow1" };
         string[] logoLines =
         {
                 " ██████╗██╗███╗   ██╗███████╗███╗   ███╗ █████╗   █████╗ ██████╗ ██████╗ ",
